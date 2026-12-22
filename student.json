@@ -1,0 +1,14 @@
+{
+    "name": "Shivam Mandal",
+    "course": "B.Tech Computer Science and Engineering",
+    "about": "I am a first-year B.Tech CSE student interested in programming, technology and web development.",
+    "education": "B.Tech CSE - Rungta University",
+    "skills": [
+        "Python",
+        "HTML",
+        "CSS",
+        "JavaScript"
+    ],
+    "email": "your-email@example.com",
+    "location": "India"
+}
